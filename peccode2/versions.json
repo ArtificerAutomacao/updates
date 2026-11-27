@@ -1,6 +1,6 @@
 {
   "versions": [
-     {
+    {
       "file": "peccode-1.2.2.bin",
       "label": "v1.2.2 - Novo Painel",
       "date": "24-09-2026",
@@ -14,9 +14,15 @@
     },
     {
       "file": "peccode-1.2.6.bin",
-      "label": "v1.2.6 - Produção",
+      "label": "v1.2.6",
       "date": "24-11-2026",
       "desc": "Log, filtro, envio, 5 redes Wi-Fi, módulo CAN (sensor, GPS e FFT), padrões de fábrica, RTC/SD/CAN no boot, painel LED (velocidade e atualização por Wi-Fi) e tara pelo BLE (AT+TARA, AT+DESTARA, FF06)"
+    },
+    {
+      "file": "peccode-1.2.7.bin",
+      "label": "v1.2.7 - Produção",
+      "date": "27-11-2026",
+      "desc": "Tudo da 1.2.6 mais: tara pelo BLE (AT+TARA, AT+DESTARA, FF06) e peso de referência (AT+PESO1) pelo peso bruto, sem efeito da tara"
     }
   ]
 }
