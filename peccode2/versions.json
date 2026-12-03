@@ -20,9 +20,15 @@
     },
     {
       "file": "peccode-1.2.7.bin",
-      "label": "v1.2.7 - Produção",
+      "label": "v1.2.7",
       "date": "27-11-2026",
       "desc": "Tudo da 1.2.6 mais: tara pelo BLE (AT+TARA, AT+DESTARA, FF06) e peso de referência (AT+PESO1) pelo peso bruto, sem efeito da tara"
+    },
+    {
+      "file": "peccode-1.2.8.bin",
+      "label": "v1.2.8 - Produção",
+      "date": "03-12-2026",
+      "desc": "Tudo da 1.2.7 mais: envia ao painel LED o peso previsto do AT+PESO1 (PREV, precisa do painel 1.0.4)"
     }
   ]
 }
