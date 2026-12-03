@@ -1,16 +1,16 @@
 {
   "versions": [
     {
-      "file": "painel-fm6126a-1.0.4.bin",
-      "label": "v1.0.4 - Painel antigo (FM6126A)",
+      "file": "painel-fm6126a-1.0.5.bin",
+      "label": "v1.0.5 - Painel antigo (FM6126A)",
       "date": "03-12-2026",
-      "desc": "Mostra o peso previsto (PREV) do AT+PESO1 em amarelo na última linha"
+      "desc": "Peso previsto (PREV) do AT+PESO1 em amarelo na última linha, sem piscar (só redesenha quando muda)"
     },
     {
-      "file": "painel-ys-p5-1.0.4.bin",
-      "label": "v1.0.4 - Painel YS-P5",
+      "file": "painel-ys-p5-1.0.5.bin",
+      "label": "v1.0.5 - Painel YS-P5",
       "date": "03-12-2026",
-      "desc": "Mostra o peso previsto (PREV) do AT+PESO1 em amarelo na última linha"
+      "desc": "Peso previsto (PREV) do AT+PESO1 em amarelo na última linha, sem piscar (só redesenha quando muda)"
     }
   ]
 }
