@@ -27,8 +27,8 @@
     {
       "file": "peccode-1.2.8.bin",
       "label": "v1.2.8 - Produção",
-      "date": "03-12-2026",
-      "desc": "Tudo da 1.2.7 mais: envia ao painel LED o peso previsto do AT+PESO1 (PREV, precisa do painel 1.0.4)"
+      "date": "09-12-2026",
+      "desc": "Tudo da 1.2.7 mais: envia ao painel LED o peso previsto do AT+PESO1 (PREV, precisa do painel 1.0.4); corrige o tempo da 1ª amostra na troca de arquivo do registro"
     }
   ]
 }
