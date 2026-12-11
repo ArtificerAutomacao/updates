@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "file": "flux-ct100-0.2.2.bin",
+      "label": "v0.2.2",
+      "date": "11-12-2026",
+      "desc": "Saldo do tanque na tela de cada bomba (do FLUX no sync, descontando o que sai)"
+    },
+    {
       "file": "flux-ct100-0.2.1.bin",
       "label": "v0.2.1",
       "date": "11-12-2026",
