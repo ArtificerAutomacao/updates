@@ -1,3 +1,10 @@
 {
-  "versions": []
+  "versions": [
+    {
+      "file": "flux-ct100-0.2.1.bin",
+      "label": "v0.2.1",
+      "date": "11-12-2026",
+      "desc": "Bluetooth derruba conexão sem liberação (5 min ou 3 recusas), barra de abas mais larga, serial e segredo guardados na memória (binário sem credencial)"
+    }
+  ]
 }
