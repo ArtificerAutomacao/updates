@@ -31,10 +31,10 @@
       "desc": "Tudo da 1.2.7 mais: envia ao painel LED o peso previsto do AT+PESO1 (PREV, precisa do painel 1.0.4); corrige o tempo da 1ª amostra na troca de arquivo do registro"
     },
     {
-      "file": "peccode-1.2.9-beta.bin",
-      "label": "v1.2.9 - Beta (testes)",
+      "file": "peccode-1.2.9-beta2.bin",
+      "label": "v1.2.9 - Beta 2 (testes)",
       "date": "12-12-2026",
-      "desc": "Tudo da 1.2.8 mais: descarta leitura inválida do conversor (picos de -85 t e -128 t no registro). Versão de testes; a de produção continua a 1.2.8"
+      "desc": "Tudo da 1.2.8 mais: lê o conversor só depois do fim de cada conversão e descarta leitura inválida (picos de -85 t e -128 t no registro). Versão de testes; a de produção continua a 1.2.8"
     }
   ]
 }
