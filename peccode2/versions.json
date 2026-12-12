@@ -34,7 +34,7 @@
       "file": "peccode-1.2.9-beta2.bin",
       "label": "v1.2.9 - Beta 2 (testes)",
       "date": "12-12-2026",
-      "desc": "Tudo da 1.2.8 mais: lê o conversor só depois do fim de cada conversão e descarta leitura inválida (picos de -85 t e -128 t no registro); modo do touch por AT+TOUCH (0 sempre habilitado, 1 desabilitado durante o registro, 2 sempre desabilitado, 3 só na tela Balança). Versão de testes; a de produção continua a 1.2.8"
+      "desc": "Tudo da 1.2.8 mais: lê o conversor só depois do fim de cada conversão e descarta leitura inválida (picos de -85 t e -128 t no registro); modo do touch por AT+TOUCH (0 sempre habilitado, 1 desabilitado durante o registro, 2 sempre desabilitado, 3 só na tela Balança e desabilitado durante o registro). Versão de testes; a de produção continua a 1.2.8"
     }
   ]
 }
