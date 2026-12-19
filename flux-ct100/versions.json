@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "file": "flux-ct100-0.2.3.bin",
+      "label": "v0.2.3",
+      "date": "19-12-2026",
+      "desc": "Serial passa a ser o MAC (troque o serial no FLUX ao atualizar); segredo gravado pelo Bluetooth (AT+ENVIOSEG)"
+    },
+    {
       "file": "flux-ct100-0.2.2.bin",
       "label": "v0.2.2",
       "date": "11-12-2026",
