@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "file": "flux-ct100-0.2.5.bin",
+      "label": "v0.2.5",
+      "date": "21-12-2026",
+      "desc": "Heartbeat com diagnóstico (tempo ligado, motivo do reinício, sinal, memória, relógio, sync, SD) e erros recentes; log enviado ao FLUX pelo botão Pedir log; heartbeat OK e recusa (401) aparecem no log"
+    },
+    {
       "file": "flux-ct100-0.2.3.bin",
       "label": "v0.2.3",
       "date": "19-12-2026",
