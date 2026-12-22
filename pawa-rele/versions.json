@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "file": "pawa-rele-2.0.1.bin",
+      "label": "v2.0.1 - Teste",
+      "date": "22-12-2026",
+      "desc": "Teste de bancada: interface web abre sempre ao ligar, sem CHAVE1+CHAVE2",
+      "sha256": "2c096176be57730d67bc9716d840794112251ed9315be403d8ef962874cf2bb7"
+    },
+    {
       "file": "pawa-rele-2.0.0.bin",
       "label": "v2.0.0 - Teste",
       "date": "13-11-2026",
