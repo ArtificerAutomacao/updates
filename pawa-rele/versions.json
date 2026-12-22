@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "file": "pawa-rele-2.0.2.bin",
+      "label": "v2.0.2 - Teste",
+      "date": "22-12-2026",
+      "desc": "Teste manual do rele pela web (Combinar/Isolar); volta ao automatico se a pagina ficar 5 s sem comunicacao",
+      "sha256": "fbd959b9e82efe11f462f0afe307e983bb635261547456581ef2d6a61cf28de5"
+    },
+    {
       "file": "pawa-rele-2.0.1.bin",
       "label": "v2.0.1 - Teste",
       "date": "22-12-2026",
