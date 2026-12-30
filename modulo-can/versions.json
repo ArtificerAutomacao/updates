@@ -9,8 +9,8 @@
     {
       "file": "modulo-can-0.1.2.bin",
       "label": "v0.1.2 - Teste",
-      "date": "15-11-2026",
-      "desc": "Sensor real BMI160/BMI120 ou LSM6DS3 e GPS real"
+      "date": "30-12-2026",
+      "desc": "Sensor real BMI160/BMI120 ou LSM6DS3 e GPS real (UART1, 9600 baud: TX do GPS no GPIO17, RX do GPS no GPIO18)"
     }
   ]
 }
