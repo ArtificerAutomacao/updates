@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "file": "flux-ct100-0.3.8.bin",
+      "label": "v0.3.8",
+      "date": "01-01-2027",
+      "desc": "Aba Calibração: botão Zerar contador (no modo calibração) e textos de orientação quebrando linha dentro do cartão"
+    },
+    {
       "file": "flux-ct100-0.3.7.bin",
       "label": "v0.3.7",
       "date": "01-01-2027",
