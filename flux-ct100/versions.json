@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "file": "flux-ct100-0.3.7.bin",
+      "label": "v0.3.7",
+      "date": "01-01-2027",
+      "desc": "Aba Calibração: contagem do encoder marcada como (x4), as 4 bordas de cada pulso (360 PPR = 1.440 por volta)"
+    },
+    {
       "file": "flux-ct100-0.3.6.bin",
       "label": "v0.3.6",
       "date": "01-01-2027",
